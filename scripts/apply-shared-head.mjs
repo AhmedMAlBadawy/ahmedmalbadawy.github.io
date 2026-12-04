@@ -20,7 +20,7 @@ const metaByFile = {
     ogTitle: "Solutions-XE | Services",
   },
   "products.html": {
-    desc: "Explore Solutions-XE products: CuraX Medical AI Assistant and the Smart Medical Tourism Platform.",
+    desc: "Explore Solutions-XE products: VetaraX veterinary HIS, CuraX Medical AI Assistant, and the Smart Medical Tourism Platform.",
     ogTitle: "Solutions-XE | Products",
   },
   "case-studies.html": {
@@ -46,6 +46,10 @@ const metaByFile = {
   "curax.html": {
     desc: "CuraX — Medical AI Assistant and secure workspace for healthcare operations with an embedded assistant.",
     ogTitle: "Solutions-XE | CuraX Medical AI Assistant",
+  },
+  "vetarax.html": {
+    desc: "VetaraX — cloud veterinary hospital information system with built-in AI for clinics and hospitals in Egypt and MENA.",
+    ogTitle: "Solutions-XE | VetaraX",
   },
 };
 
@@ -81,6 +85,7 @@ const navByFile = {
   "contact.html": navFor("contact"),
   "medical-tourism-platform.html": navFor("products"),
   "curax.html": navFor("products"),
+  "vetarax.html": navFor("products"),
 };
 
 function headExtras(file) {
